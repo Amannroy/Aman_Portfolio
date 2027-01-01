@@ -740,7 +740,7 @@
           <h3>Server & API</h3>
           <div class="skill-tags">
             <span class="tag">Node.js</span>
-            <span class="tag">Express.js</span>
+            <span class="tag">Express.js</span><span class="tag">FastAPI</span>
             <span class="tag">REST APIs</span>
             <span class="tag">JWT Auth</span>
             <span class="tag">API Security</span>
@@ -752,7 +752,7 @@
           <p class="skill-cat">Database</p>
           <h3>Data Storage</h3>
           <div class="skill-tags">
-            <span class="tag">MongoDB</span>
+            <span class="tag">MongoDB</span><span class="tag">PostgreSQL</span>
             <span class="tag">MySQL</span>
             <span class="tag">Schema Design</span>
             <span class="tag">Query Optimization</span>
@@ -767,7 +767,7 @@
             <span class="tag">Gemini API</span>
             <span class="tag">Prompt Engineering</span>
             <span class="tag">LLM Integration</span>
-            <span class="tag">RAG (Conceptual)</span>
+            <span class="tag">RAG</span><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">MCP</span><span class="tag">Tool Calling</span>
           </div>
         </div>
 
@@ -780,7 +780,7 @@
             <span class="tag">Vercel</span>
             <span class="tag">Render</span>
             <span class="tag">MongoDB Atlas</span>
-            <span class="tag">CI/CD</span>
+            <span class="tag">CI/CD</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span>
           </div>
         </div>
 
@@ -832,9 +832,29 @@
       <h2 class="section-title reveal">FEATURED<br>PROJECTS</h2>
 
       <div class="projects-grid">
+        <!-- Flagship: OpsPilot AI -->
+        <article class="project-card reveal" style="grid-column:1 / -1;">
+          <div class="project-num">01</div>
+          <h3>OPSPILOT AI — AGENTIC INCIDENT INVESTIGATION</h3>
+          <p class="project-desc" style="color:var(--text);flex:initial;">Flagship personal project · v1.0.0 · Deployed</p>
+          <p class="project-desc" style="flex:initial;"><strong>Problem:</strong> Engineers need to correlate logs, runbooks and diagnostics without unsupported root-cause claims or unsafe remediation.</p>
+          <p class="project-desc" style="flex:initial;"><strong>Solution and architecture:</strong> Next.js on Vercel proxies requests to a Dockerized FastAPI service on Render. A LangGraph supervisor orchestrates log, knowledge, diagnostic and resolution agents. LangChain/Groq produces structured outputs; FastEmbed/Qdrant retrieves runbooks; allowlisted, read-only MCP tools inspect synthetic incident data. PostgreSQL persists reports, users, tickets and quota records.</p>
+          <p class="project-desc" style="flex:initial;"><strong>Engineering:</strong> HTTP 202 and polling, evidence-citation validation, redaction, ownership checks, bounded retries, human approval and one ticket per investigation. GitHub Actions gates deployment.</p>
+          <p class="project-desc" style="flex:initial;"><strong>Documented validation:</strong> 557 passing backend tests with mocked LLM, 25 mocked-API Playwright browser tests, 11/11 offline adversarial cases. Results are recorded in the repository, not independently rerun here.</p>
+          <p class="project-desc" style="flex:initial;"><strong>Limitations:</strong> Free-tier cold starts and quota restrictions, synthetic incidents and simulated diagnostics, no autonomous remediation or enterprise-scale guarantees.</p>
+          <div class="project-stack"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Qdrant</span><span class="tag">MCP</span><span class="tag">FastAPI</span><span class="tag">Next.js</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div>
+          <div class="project-links" style="flex-wrap:wrap;">
+            <a class="proj-link" href="https://opspilot-ai-pi.vercel.app/" target="_blank" rel="noopener noreferrer">Live application ↗</a>
+            <a class="proj-link" href="https://github.com/Amannroy/opspilot-ai" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a class="proj-link" href="https://github.com/Amannroy/opspilot-ai/releases/download/v1.0.0/OpsPilot_AI_High_Level_Design.pdf" target="_blank" rel="noopener noreferrer">HLD PDF ↗</a>
+            <a class="proj-link" href="https://github.com/Amannroy/opspilot-ai/releases/download/v1.0.0/OpsPilot_AI_HLD_and_LLD.pdf" target="_blank" rel="noopener noreferrer">HLD + LLD PDF ↗</a>
+            <a class="proj-link" href="https://github.com/Amannroy/opspilot-ai/releases/download/v1.0.0/OpsPilot_AI_Final_Demo.mp4" target="_blank" rel="noopener noreferrer">Demo video ↗</a>
+            <a class="proj-link" href="https://github.com/Amannroy/opspilot-ai/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Release ↗</a>
+          </div>
+        </article>
         <!-- Project 1 -->
         <div class="project-card reveal">
-          <div class="project-num">01</div>
+          <div class="project-num">02</div>
           <h3>AI INVOICE AUTOMATION SAAS</h3>
           <p class="project-desc">
             A full-stack AI-powered SaaS platform that converts natural language prompts into
@@ -862,7 +882,7 @@
 
         <!-- Project 2 -->
         <div class="project-card reveal">
-          <div class="project-num">02</div>
+          <div class="project-num">03</div>
           <h3>AI CONTENT AUTOMATION PLATFORM</h3>
           <p class="project-desc">
             An AI-powered platform for generating SEO-friendly blogs using the Gemini API.
@@ -901,7 +921,7 @@
         <p class="edu-period">2024 — 2026</p>
         <h3>MASTER OF COMPUTER APPLICATIONS</h3>
         <p class="edu-school">Lovely Professional University</p>
-        <p class="edu-school" style="font-size:12px; margin-top:4px;">Pursuing</p>
+        <p class="edu-school" style="font-size:12px; margin-top:4px;">Completed 2026 · CGPA 7.2</p>
       </div>
 
       <div class="edu-card reveal" data-degree="BCA">
